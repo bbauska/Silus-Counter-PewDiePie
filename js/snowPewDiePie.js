@@ -26,9 +26,9 @@ const period = [
 ];
 
 /* 30 Emojis to substitute for snowflakes */
-const fun = ['❤️', '🌈', '⚡️', '💥', '✨', '💫', '👺', '🤑', '🐯', '🐹', '🐺', '😬', '🐵', '👹',
-             '🐶', '🐘', '🦉', '🐒', '🐱', '🐫', '🎂', '🍿', '☠️', '🤬', '🤓', '👌', '👨🏻‍💻', '🐷',
-             '❤️', '😻', '🥩', '🐔', '💘', '🎯', '🔫', '🎮', '♠', '👓', '🎤'];
+const fun = ['❤️', '🌈', '⚡️', '💥', '✨', '🍿', '👺', '🤑', '🎥', '🐹', '🐺', '😬', '🐵', '👹',
+             '🎛️', '📺', '🦉', '💣', '🎱', '🎯', '🎂', '⚾', '️😎', '🤬', '🤓', '🎧', '👨🏻‍💻', '🎲',
+             '️🧩', '🖥️', '🎮', '🐔', '💘', '♟️', '🔫', '🤖', '♠', '🖱️', '🎤'];
 
 /* The CSS styles for the snowflakes and container */
 const cssString = `.snowfall-container {
@@ -151,7 +151,7 @@ function appendSnow() {
       flake.classList.add('snowflake');
       flake.setAttribute('aria-hidden', 'true');
       flake.setAttribute('role', 'presentation');
-      flake.innerText = '🥩';
+      flake.innerText = '👾️';
       resetFlake(flake);
       flakes.push(flake);
       field.appendChild(flake);
