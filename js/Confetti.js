@@ -1,4 +1,4 @@
-/* js/confetti.js of silus-counter-pewdiepie for silus-counter-pewdiepie.org */
+/* js/confetti.js of silus-counter-pewdiepie for silus-counter-pewdiepie.bauska.org */
 const confettiContainer = document.querySelector('#confetti-container');
 const showConfetti = () => {
   const confetti = document.createElement('div');
